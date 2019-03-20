@@ -1,2 +1,2 @@
 ### JavaScript for Everyone
-#### Asabeneh Shitahun Yetayeh
+#### By Asabeneh Shitahun Yetayeh: Instructor and Developer
