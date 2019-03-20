@@ -17,16 +17,18 @@ When you have that working, modify your program to print "FizzBuzz" for numbers 
 
 3. Maximum
 Math.max returns its largest argument. We can build something like that now. Write a function findMax that takes three arguments and returns their maxiumum. Without method.
+```js
 console.log(findMax(0, 10, 5));
 10
 console.log(findMax(0, -10,-2));
 0
+```
 4. Reversing an array
 Arrays have a reverse method which changes the array by inverting the order in which its elements appear. For this exercise, write a function, reverseArray. The  reverseArray, takes an array as argument and produces a new array that has the same elements in the inverse order. Without reverse method.
 ```js
 console.log(reverseArray(["A", "B", "C"]));
  ["C", "B", "A"]
-``
+```
 5. Modifying an array
 Write a function called modifyArray takes array as parameter and modifies the fifth item of the array and returns the array. If the array length is less than five it return ‘item not found’.
 ```js
