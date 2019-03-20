@@ -1,9 +1,13 @@
 Welcome to the JavaScript-for-Everyone wiki!
-Write a function which count the number of occurrence of words in a paragraph or a sentence.The function countWords takes a paragraph and two words as parameters. It compare  which word is most frequently occurred in the paragraph.
+## JavaScript Test 1
+1. Write a function which count the number of occurrence of words in a paragraph or a sentence.The function countWords takes a paragraph and two words as parameters. It compare  which word is most frequently occurred in the paragraph.
+```js
+
 const paragraph = 'I love teaching. If you do not love teaching what else can you love. I love JavaScript if you do not love something which can give life to your application what else can you love.';
 console.log(countWords(paragraph,'love', 'you'));
 The word love more frequently occurred than you.
-       2. Write a function which takes an array parameter and returns an array of the data types of each item:
+```
+2. Write a function which takes an array parameter and returns an array of the data types of each item:
 const arr = ['Asabeneh', 100, true, null, undefined, {job:'teaching'}];
 console.log(checkDatatTypes(arr));
 ["string", "number", "boolean", "object", "undefined", "object"]
@@ -11,27 +15,25 @@ const mixedData = ["John", 25, "David", 30, "Sara", 22];
 console.log(checkDatatTypes(mixedData));
 ["string","number","string","number","string","number"];
 
-      3. Create a function which filter ages greater than 18.
+3. Create a function which filter ages greater than 18.
 const ages = [35, 30, 17, 18, 15, 22, 16, 20];
 console.log(agesGreaterEighteen(ages));
 [35, 30, 22, , 20];
-   
-    
-     4. Write a function which calculate the average age of the group. 
+ 4. Write a function which calculate the average age of the group. 
 
 console.log(averageAge(ages));
 22
-     5. Write a function named shuffle, it takes an array parameter and it returns a shuffled array.
+ 5. Write a function named shuffle, it takes an array parameter and it returns a shuffled array.
 	
 shuffle([1,2,3,4,5];
 [3,1,5,2,4]
 
- 6. Write a function which can generate a random Finnish car code. 
+6. Write a function which can generate a random Finnish car code. 
  console.log(genCarPlateNum())
 AFG-205
 console.log(genCarPlateNum())
 JCB-586
-   7.  The following shopping cart has four products. Create an addProduct, removeProduct ,editProduct , removeAll functions to  modify the shopping cart. 
+7.  The following shopping cart has four products. Create an addProduct, removeProduct ,editProduct , removeAll functions to  modify the shopping cart. 
 const shoppingCart = ['Milk','Coffee','Tea', 'Honey'];
 
 addProduct( "Meat");
@@ -44,15 +46,6 @@ removeProduct(0);
 ["Coffee", "Tea", "Sugar", "Meat"]
 removeProduct(3);
 ["Coffee", "Tea", "Sugar"]
-
-
- 
-
-
-
-
-
-
 8. The following todoList has three tasks. Create an addTask, removeTask, editTask, toggleTask, toggleAll, removeAll functions to  modify the todoList. 
 const todoList = [
 {
@@ -74,8 +67,6 @@ const todoList = [
 	
 }]
 
-
-
 9. Write a function which check if items of an array are unique?
 const arrOne = [1, 4, 6, 2, 1];
 console.log(checkUniqueness(arrOne));
