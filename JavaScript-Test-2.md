@@ -1,138 +1,72 @@
-1. Write a function which count the number of occurrence of a word in a paragraph or a sentence.The function countWords takes a paragraph and word as parameters.
+1. Looping a triangle
+Write a loop that makes seven calls to console.log to output the following triangle:
 ```js
-const paragraph = 'I love teaching. If you do not love teaching what else can you love. I love JavaScript if you do not love something which can give life to your application what else can you love.';
-console.log(countWords(paragraph,'love'));
-6
+#
+##
+###
+####
+#####
+######
+#######
 ```
-2. Write a function which takes an array parameter and returns an array of the data types of each item:
-```js
-const arr = ['Asabeneh', 100, true, null, undefined, {job:'teaching'}];
-console.log(checkDatatTypes(arr));
-["string", "number", "boolean", "object", "undefined", "object"]
-const mixedData = ["John", 25, "David", 30, "Sara", 22];
-console.log(checkDatatTypes(mixedData));
-["string","number","string","number","string","number"];
-```
-3. Create a function which filter ages greater than 18.
-```js
-const ages = [35, 30, 17, 18, 15, 22, 16, 20];
-console.log(agesGreaterEighteen(ages));
-[35, 30, 22, , 20];
-```
-4. Write a function which remove an item or items from the middle of the array and replace with two items
-5. Write a function which calculate the average age of the group. 
-```js
-console.log(averageAge(ages));
-22
-```
- 6.  Write a function which can generate a random Finnish car code. 
-```js
-console.log(genCarPlateNum())
-AFG-205
-console.log(genCarPlateNum())
-JCB-586
-```
-7. Write a function which can generate  a random Finnish social security number.
-```js
- console.log(genSocialSecurityNum())
-		220590-255H
-console.log(genSocialSecurityNum())
-		190395-225J
-```
-8.  The following shopping cart has four products. Create an addProduct, removeProduct and editProduct functions to  modify the shopping cart. Add , remove, edit at least one product
-```js
-const shoppingCart = ['Milk','Coffee','Tea', 'Honey'];
-addProduct( "Meat");
-["Milk", "Coffee", "Tea", "Honey", "Meat"]
-editProduct(3, "Sugar" );
-["Milk", "Coffee", "Tea", "Sugar", "Meat"]
-removeProduct(0);
-["Coffee", "Tea", "Sugar", "Meat"]
-removeProduct(3);
-["Coffee", "Tea", "Sugar"]
+It may be useful to know that you can find the length of a string by writing .length after it.
+2. FizzBuzz
 
-```
-9. The following todoList has three tasks. Create an addTask, removeTask and editTask functions to  modify the todoList. Add, remove or edit at least on task
-```
-const todoList = [
-{
-	task:'Prepare JS Test',
-	time:'3/1/2019 12:00',
-	completed:true
-	
-},
-{
-	task:'Give JS Test',
-	time:'3/1/2019 1:00',
-	completed:false
-	
-},
-{
-	task:'Sprint Retrospective',
-	time:'3/1/2019 3:00',
-	completed:false
-	
-}];
+2. Write a program that uses console.log to print all the numbers from 1 to 100, with two exceptions. For numbers divisible by 3, print "Fizz" instead of the number, and for numbers divisible by 5 (and not 3), print "Buzz" instead.
+When you have that working, modify your program to print "FizzBuzz" for numbers that are divisible by both 3 and 5 (and still print "Fizz" or "Buzz"for numbers divisible by only one of those).
 
-```
-10. Write a function which check if items of an array are unique?
+3. Maximum
+Math.max returns its largest argument. We can build something like that now. Write a function findMax that takes three arguments and returns their maxiumum. Without method.
+console.log(findMax(0, 10, 5));
+10
+console.log(findMax(0, -10,-2));
+0
+4. Reversing an array
+Arrays have a reverse method which changes the array by inverting the order in which its elements appear. For this exercise, write a function, reverseArray. The  reverseArray, takes an array as argument and produces a new array that has the same elements in the inverse order. Without reverse method.
 ```js
-const arrOne = [1, 4, 6, 2, 1];
-console.log(checkUniqueness(arrOne));
-false
-const arrTwo = [1, 4, 6, 2, 3]
-console.log(checkUniqueness(arrTwo));
+console.log(reverseArray(["A", "B", "C"]));
+ ["C", "B", "A"]
+``
+5. Modifying an array
+Write a function called modifyArray takes array as parameter and modifies the fifth item of the array and returns the array. If the array length is less than five it return ‘item not found’.
+```js
+console.log(modifyArray(["Avocado", "Tomato", "Potato","Mango", "Lemon","Carrot"]);
+// →["Avocado", "Tomato", "Potato","Mango", "LEMON", "Carrot"]
+console.log(modifyArray(["Google", "Facebook","Apple", "Amazon","Microsoft",  "IBM"]);
+// →["Google", "Facebook","Apple", "Amazon","MICROSOFT",  "IBM"]
+console.log(modifyArray(["Google", "Facebook","Apple", "Amazon"]);
+// →"Not Found"
+```
+6.Write a function which returns array of seven random numbers in a range of 0-9. All the numbers must be unique
+```js
+sevenRandomNumbers()
+[1,4,5,7,9,8,0]
+```
+7. Write a funch which takes any number of arguments and return the sum of the arguments
+```js
+sum(1,2,3) 
+ 6
+sum(1,2,3,4) 
+10
+```
+ 
+8. Write a function which removes items from the middle of an array and replace with three items.
+```js
+removeMiddleItem([1,2,3], 4,5,6)
+[1,4,5,6,3]
+removeMiddleItem([1,2,3,4], 4,5,6) 
+ [1,4,5,6,4]
+```
+9. Calculate the total annual income of the person by extracting the following text. 'He earns 5000 euro from salary per month, 10000 euro annual bonus, 15000 euro online courses per month.'
+
+10. Create a function that takes two strings and returns true if the first argument ends with the second argument; otherewise return false .
+Take two strings as arguments.
+Determine if second string matches ending of first string.
+Return boolean value.
+Example
+```js
+yourFunc("integrity", "ity")
 true
-```
-
-### Bonus
-11.  Write a function which filter users who has  scoresGreaterThan85, 
-Write a function which addUser  to the user array only if the user does not exist. 
-Write a function which addUserSkill which can add skill to a user only if the user exist. 
-Write a function which editUser if the user exist in the users array.
-```js
-const users = [
-{
-	name:'Brook', 
-	scores:75,
-	skills:['HTM', 'CSS', 'JS'],
-	age:16
-},
-{
-	name:'Alex', 
-	scores:80,
-	skills:['HTM', 'CSS', 'JS'],
-	age:18
-}, 
-{
-	name:'David', 
-	scores:75,
-	skills:['HTM', 'CSS'],
-	age:22
-}, 
-{
-	name:'John', 
-	scores:85,
-	skills:['HTM'],
-	age:25
-},
-{
-	name:'Sara',
-	scores:95,
-	skills:['HTM', 'CSS', 'JS'],
-	age: 26
-},
-{
-	name:'Martha', 
-	scores:80,
-	skills:['HTM', 'CSS', 'JS'],
-	age:18
-},
-{
-	name:'Thomas',
-	scores:90,
-	skills:['HTM', 'CSS', 'JS'],
-	age:20
-}
-];
+yourFunc("integration", "tio")
+false
 ```
