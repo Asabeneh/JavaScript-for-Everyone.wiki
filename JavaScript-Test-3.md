@@ -19,25 +19,33 @@ console.log(checkDatatTypes(mixedData));
    console.log(agesGreaterEighteen(ages));
    [35, 30, 22, , 20];
 ```
- 4. Write a function which calculate the average age of the group. 
+ 4. Write a function which remove an item or items from the middle of the array and replace with two items
+
+ 5. Write a function which calculate the average age of the group. 
 ```js
    console.log(averageAge(ages));
+   22
 ```
-
- 5. Write a function named shuffle, it takes an array parameter and it returns a shuffled array.
+ 6. Write a function named shuffle, it takes an array parameter and it returns a shuffled array.
 ```js	
 console.log(shuffle([1,2,3,4,5]);
 [3,1,5,2,4]
 ```
 6. Write a function which can generate a random Finnish car code. 
- 
 ```js
    console.log(genCarPlateNum())
    AFG-205
    console.log(genCarPlateNum())
    JCB-586
 ```
-7.  The following shopping cart has four products. Create an addProduct, removeProduct ,editProduct , removeAll functions to  modify the shopping cart. 
+7. Write a function which can generate  a random Finnish social security number.
+```js
+   console.log(genSocialSecurityNum())
+		220590-255H
+   console.log(genSocialSecurityNum())
+		190395-225J
+```
+8.  The following shopping cart has four products. Create an addProduct, removeProduct ,editProduct , removeAll functions to  modify the shopping cart. 
 ```js
    const shoppingCart = ['Milk','Coffee','Tea', 'Honey'];
    addProduct( "Meat");
@@ -49,7 +57,7 @@ console.log(shuffle([1,2,3,4,5]);
    removeProduct(3);
    ["Coffee", "Tea", "Sugar"]
 ```
-8. The following todoList has three tasks. Create an addTask, removeTask, editTask, toggleTask, toggleAll, removeAll functions to  modify the todoList. 
+9. The following todoList has three tasks. Create an addTask, removeTask, editTask, toggleTask, toggleAll, removeAll functions to  modify the todoList. 
 ```js
 const todoList = [
 {
@@ -71,7 +79,7 @@ const todoList = [
 	
 }]
 ```
-9. Write a function which check if items of an array are unique?
+10. Write a function which check if items of an array are unique?
 ```js
 const arrOne = [1, 4, 6, 2, 1];
 console.log(checkUniqueness(arrOne));
@@ -130,6 +138,59 @@ const users = [
 }
 ];
 ```
+# Bonus
+11.  Write a function which filter users who has  scoresGreaterThan85, 
+Write a function which addUser  to the user array only if the user does not exist. 
+Write a function which addUserSkill which can add skill to a user only if the user exist. 
+Write a function which editUser if the user exist in the users array.
+```js
+const users = [
+{
+	name:'Brook', 
+	scores:75,
+	skills:['HTM', 'CSS', 'JS'],
+	age:16
+},
+{
+	name:'Alex', 
+	scores:80,
+	skills:['HTM', 'CSS', 'JS'],
+	age:18
+}, 
+{
+	name:'David', 
+	scores:75,
+	skills:['HTM', 'CSS'],
+	age:22
+}, 
+{
+	name:'John', 
+	scores:85,
+	skills:['HTM'],
+	age:25
+},
+{
+	name:'Sara',
+	scores:95,
+	skills:['HTM', 'CSS', 'JS'],
+	age: 26
+},
+{
+	name:'Martha', 
+	scores:80,
+	skills:['HTM', 'CSS', 'JS'],
+	age:18
+},
+{
+	name:'Thomas',
+	scores:90,
+	skills:['HTM', 'CSS', 'JS'],
+	age:20
+}
+];
+```
+
+
 
 
 
