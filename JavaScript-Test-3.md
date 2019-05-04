@@ -26,11 +26,6 @@ console.log(checkDatatTypes(mixedData));
    console.log(averageAge(ages));
    22
 ```
- 6. Write a function named shuffle, it takes an array parameter and it returns a shuffled array.
-```js	
-console.log(shuffle([1,2,3,4,5]);
-[3,1,5,2,4]
-```
 6. Write a function which can generate a random Finnish car code. 
 ```js
    console.log(genCarPlateNum())
@@ -88,58 +83,13 @@ const arrTwo = [1, 4, 6, 2, 3]
 console.log(checkUniqueness(arrTwo));
 true
 ```
-10.  Write a function which filter users who has  scoresGreaterThan85, 
-Write a function which addUser  to the user array only if the user does not exist. 
-Write a function which addUserSkill which can add skill to a user only if the user exist. 
-Write a function which editUser if the user exist in the users array.
-```js
-const users = [
-{
-	name:'Brook', 
-	scores:75,
-	skills:['HTM', 'CSS', 'JS'],
-	age:16
-},
-{
-	name:'Alex', 
-	scores:80,
-	skills:['HTM', 'CSS', 'JS'],
-	age:18
-}, 
-{
-	name:'David', 
-	scores:75,
-	skills:['HTM', 'CSS'],
-	age:22
-}, 
-{
-	name:'John', 
-	scores:85,
-	skills:['HTM'],
-	age:25
-},
-{
-	name:'Sara',
-	scores:95,
-	skills:['HTM', 'CSS', 'JS'],
-	age: 26
-},
-{
-	name:'Martha', 
-	scores:80,
-	skills:['HTM', 'CSS', 'JS'],
-	age:18
-},
-{
-	name:'Thomas',
-	scores:90,
-	skills:['HTM', 'CSS', 'JS'],
-	age:20
-}
-];
+ 11. Write a function named shuffle, it takes an array parameter and it returns a shuffled array.
+```js	
+console.log(shuffle([1,2,3,4,5]);
+[3,1,5,2,4]
 ```
 # Bonus
-11.  Write a function which filter users who has  scoresGreaterThan85, 
+Write a function which filter users who has  scoresGreaterThan85, 
 Write a function which addUser  to the user array only if the user does not exist. 
 Write a function which addUserSkill which can add skill to a user only if the user exist. 
 Write a function which editUser if the user exist in the users array.
