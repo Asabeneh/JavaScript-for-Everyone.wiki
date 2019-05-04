@@ -1,9 +1,8 @@
 #### Try to solve the question by yourself before you check the [solutions](https://github.com/Asabeneh/JavaScript-for-Everyone/blob/master/solutions/javascript-test-3.js)
-1. Write a function which count the number of occurrence of words in a paragraph or a sentence.The function countWords takes a paragraph and two words as parameters. It compare  which word is most frequently occurred in the paragraph.
-```js
+Write a function which count the number of occurrence of a word in a paragraph or a sentence.The function countWords takes a paragraph and word as parameters.
 const paragraph = 'I love teaching. If you do not love teaching what else can you love. I love JavaScript if you do not love something which can give life to your application what else can you love.';
-console.log(countWords(paragraph,'love', 'you'));
-The word love more frequently occurred than you.
+console.log(countWords(paragraph,'love'));
+6
 ```
 2. Write a function which takes an array parameter and returns an array of the data types of each item:
 ```js
