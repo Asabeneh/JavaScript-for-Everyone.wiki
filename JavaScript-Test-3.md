@@ -23,7 +23,7 @@ console.log(checkDatatTypes(mixedData));
 ```js
    console.log(averageAge(ages));
 ```
-22
+
  5. Write a function named shuffle, it takes an array parameter and it returns a shuffled array.
 ```js	
 console.log(shuffle([1,2,3,4,5]);
