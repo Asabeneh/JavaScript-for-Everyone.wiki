@@ -19,13 +19,14 @@ console.log(checkDatatTypes(mixedData));
    console.log(agesGreaterEighteen(ages));
    [35, 30, 22, , 20];
 ```
- 4. Write a function which remove an item or items from the middle of the array and replace with two items
-
- 5. Write a function which calculate the average age of the group. 
+4. Write a function which calculate the average age of the group. 
 ```js
    console.log(averageAge(ages));
    22
 ```
+5. Write a function which remove an item or items from the middle of the array and replace with two items
+
+
 6. Write a function which can generate a random Finnish car code. 
 ```js
    console.log(genCarPlateNum())
