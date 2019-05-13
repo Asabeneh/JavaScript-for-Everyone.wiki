@@ -20,7 +20,7 @@ const ages = [35, 30, 17, 18, 15, 22, 16, 20];
 console.log(agesGreaterEighteen(ages));
 [35, 30, 22, , 20];
 ```
-4.Write a function which calculate the average age of the group. 
+4. Write a function which calculate the average age of the group. 
 ```js
 console.log(averageAge(ages));
 22
@@ -31,7 +31,7 @@ console.log(averageAge(ages));
 shuffle([1,2,3,4,5];
 [3,1,5,2,4]
 ```
-6.  Write a function which can generate a random Finnish car code. 
+6. Write a function which can generate a random Finnish car code. 
 ```js
 console.log(genCarPlateNum())
 AFG-205
@@ -54,7 +54,7 @@ removeProduct(3);
 ["Coffee", "Tea", "Sugar"]
 
 ```
-8.The following todoList has three tasks. Create an addTask, removeTask, editTask, toggleTask, toggleAll, removeAll functions to  modify the todoList. 
+8. The following todoList has three tasks. Create an addTask, removeTask, editTask, toggleTask, toggleAll, removeAll functions to  modify the todoList. 
 ```js
 const todoList = [
 {
