@@ -31,13 +31,13 @@
 ```
 4. Create a function called ***isEmpty*** which check if the parameter is empty. If the parameter is empty, it returns true else it returns false.
 ```js
-isEmpty('') // true
-isEmpty(' ') // false
-isEmpty('Asabeneh') // false
-isEmpty([]) // true
-isEmpty(['HTML', 'CSS', 'JS']) // false;
-isEmpty({}) //true
-isEmpty({name:'Asabeneh', age:200}) // false
+    isEmpty('') // true
+    isEmpty(' ') // false
+    isEmpty('Asabeneh') // false
+    isEmpty([]) // true
+    isEmpty(['HTML', 'CSS', 'JS']) // false;
+    isEmpty({}) //true
+    isEmpty({name:'Asabeneh', age:200}) // false
 ```
 5. Create a function called ***isPalindrome*** which check if a parameter is a palindrome or not.
 Don't use the built in reverse method.
@@ -70,82 +70,81 @@ Don't use the built in reverse method.
       ];
    ```
    7. Count the number of palindrome words in the following sentence.
-   ```js
+ ```js
+    const sentence = `He met his mom at noon and she was watching an epsoide of the begninging of her Solos. Her tenet helped her to level up her stats. After that H went to kayak driving Civic Honda.`
 
-const sentence = `He met his mom at noon and she was watching an episode of the beginning of her Solos. Her tenet helped her to level up her stats. After that H went to kayak driving Civic Honda.`
-
-  ```
+```
 
 ```js
-const users = [
-{
-    _id: 'ab12ex',
-    username: 'Alex',
-    email: 'alex@alex.com',
-    password: '123123',
-    createdAt:'17/05/2019 9:00 AM',
-    isLoggedIn: false
-},
-{
-    _id: 'fg12cy',
-    username: 'Asab',
-    email: 'asab@asab.com',
-    password: '123456',
-    createdAt:'17/05/2019 9:30 AM',
-    isLoggedIn: true
-},
-{
-    _id: 'zwf8md',
-    username: 'Brook',
-    email: 'brook@brook.com',
-    password: '123111',
-    createdAt:'17/05/2019 9:45 AM',
-    isLoggedIn: true
-},
-{
-    _id: 'eefamr',
-    username: 'Martha',
-    email: 'martha@martha.com',
-    password: '123222',
-    createdAt:'17/05/2019 9:50 AM',
-    isLoggedIn: false
-},
-{
-    _id: 'ghderc',
-    username: 'Thomas',
-    email: 'thomas@thomas.com',
-    password: '123333',
-    createdAt:'17/05/2019 10:00 AM',
-    isLoggedIn: false
-}
-];
-
-const products = [
+    const users = [
     {
-        _id: 'eedfcf',
-        name: 'mobile phone',
-        description: 'Huawei Honor',
-        price:200,
-        Rating: [{ userId: 'fg12cy', rating: 5 }, { userId: 'zwf8md', rating: 4.5 }],
-        likes: []
+        _id: 'ab12ex',
+        username: 'Alex',
+        email: 'alex@alex.com',
+        password: '123123',
+        createdAt:'17/05/2019 9:00 AM',
+        isLoggedIn: false
     },
     {
-        _id: 'aegfal',
-        name: 'Laptop',
-        description: 'MacPro: System Darwin',
-        price:2500,
-        Rating: [],
-        likes: ['fg12cy']
+        _id: 'fg12cy',
+        username: 'Asab',
+        email: 'asab@asab.com',
+        password: '123456',
+        createdAt:'17/05/2019 9:30 AM',
+        isLoggedIn: true
     },
     {
-        _id: 'hedfcg',
-        name: 'TV',
-        description: 'Smart TV:Procaster',
-        price:400,
-        Rating: [{userId: 'fg12cy', rating:5}],
-        likes: ['fg12cy']
+        _id: 'zwf8md',
+        username: 'Brook',
+        email: 'brook@brook.com',
+        password: '123111',
+        createdAt:'17/05/2019 9:45 AM',
+        isLoggedIn: true
+    },
+    {
+        _id: 'eefamr',
+        username: 'Martha',
+        email: 'martha@martha.com',
+        password: '123222',
+        createdAt:'17/05/2019 9:50 AM',
+        isLoggedIn: false
+    },
+    {
+        _id: 'ghderc',
+        username: 'Thomas',
+        email: 'thomas@thomas.com',
+        password: '123333',
+        createdAt:'17/05/2019 10:00 AM',
+        isLoggedIn: false
     }
-]
+    ];
+
+    const products = [
+        {
+            _id: 'eedfcf',
+            name: 'mobile phone',
+            description: 'Huawei Honor',
+            price:200,
+            Rating: [{ userId: 'fg12cy', rating: 5 }, { userId: 'zwf8md', rating: 4.5 }],
+            likes: []
+        },
+        {
+            _id: 'aegfal',
+            name: 'Laptop',
+            description: 'MacPro: System Darwin',
+            price:2500,
+            Rating: [],
+            likes: ['fg12cy']
+        },
+        {
+            _id: 'hedfcg',
+            name: 'TV',
+            description: 'Smart TV:Procaster',
+            price:400,
+            Rating: [{userId: 'fg12cy', rating:5}],
+            likes: ['fg12cy']
+        }
+    ]
  ```
 8. Imagine you are getting the above users collection from a MongoDB database. 
 
