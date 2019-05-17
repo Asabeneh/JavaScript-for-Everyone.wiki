@@ -1,5 +1,5 @@
 #### Read each questions carefully. After you finish send to my email as .html or .txt file. 
-### You are not allowed to use functional programming such as map, filter, reduce and others 
+##### Don't use map, filter, reduce and other functional programming methods in this test.  
 1. Create a function which solve quadratic equation ax2 + bx + c = 0. A quadratic equation may have one, two or no solution. The function should return a set of the solution(s).
  ```js
  
