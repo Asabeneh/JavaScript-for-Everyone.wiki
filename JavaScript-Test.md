@@ -62,7 +62,7 @@ Don't use the built in reverse method.
         'Mom',
         'Noon ',
         'Rotor',
-        'Sagas',
+        'Sagas ',
         'Solar',
         'Stats',
         'Tenet ',
