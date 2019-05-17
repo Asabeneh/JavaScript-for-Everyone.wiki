@@ -20,6 +20,7 @@
 
 ```
 3. Write a function ***rangeOfPrimes***. It takes two parameters, a starting number and an ending number . The function returns an object with properties primes and count. The primes value is an array of prime numbers and count value is the number of prime numbers in the array. See example
+
 ```js
       console.log(rangeOfPrimes(2, 11));
       //{primes:[2, 3, 5, 7, 11], count:5}
@@ -40,6 +41,7 @@
     isEmpty({name:'Asabeneh', age:200}) // false
 ```
 5.  a. Create a function called ***reverse*** which take a parameter and it returns the reverse of the parameter:
+
 ```js
    reverse('cat'); // tac
    reverse('123'); // 321
@@ -47,6 +49,7 @@
 ``` 
     b. Create a function called ***isPalindrome*** which check if a parameter is a palindrome or not.
 Don't use the built in reverse method.
+
 ```js
       console.log(isPalindrome('Anna'));//true
       console.log(isPalindrome(121));//true
@@ -55,6 +58,7 @@ Don't use the built in reverse method.
       console.log(isPalindrome('Asab'));//false
       console.log(isPalindrome('cat'));//false
 ```
+
 6. Create a function called ***countPalindrowWords*** which counts the number of palindrome words in the palindoromeWords array or in any array.
 ```js
       const palindromeWords = [
