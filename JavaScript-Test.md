@@ -71,7 +71,7 @@ Don't use the built in reverse method.
    ```
    7. Count the number of palindrome words in the following sentence.
  ```js
-    const sentence = `He met his mom at noon and she was watching an epsoide of the begninging of her Solos. Her tenet helped her to level up her stats. After that H went to kayak driving Civic Honda.`
+    const sentence = `He met his mom at noon and she was watching an epsoide of the begninging of her Solos. Her tenet helped her to level up her stats. After that he went to kayak driving Civic Honda.`
 
 ```
 
