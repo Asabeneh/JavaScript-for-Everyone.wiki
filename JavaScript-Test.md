@@ -1,5 +1,5 @@
 #### Read each questions carefully. After you finish send to my email as .html or .txt file. 
-### You are not allowed to use functional programming. 
+### You are not allowed to use functional programming such as map, filter, reduce and others 
 1. Create a function which solve quadratic equation ax2 + bx + c = 0. A quadratic equation may have one, two or no solution. The function should return a set of the solution/s.
  ```js
  
@@ -40,6 +40,7 @@ isEmpty({}) //true
 isEmpty({name:'Asabeneh', age:200}) // false
 ```
 5. Create a function called ***isPalindrome*** which check if a parameter is a palindrome or not.
+Don't use the built in reverse method.
 ```js
       console.log(isPalindrome('Anna'));//true
       console.log(isPalindrome(121));//true
@@ -68,12 +69,14 @@ isEmpty({name:'Asabeneh', age:200}) // false
         'Wow'
       ];
    ```
-   7. Count the number of palindrome words in the following sents.
+   7. Count the number of palindrome words in the following sentence.
    ```js
-const sentence = `He met his mom at noon and she was watching an epsoide of the begninging of her Solos. Her tenet helped her to level up her stats. After that H went to kayak driving Civic Honda.`
-      ```
 
-    ```js
+const sentence = `He met his mom at noon and she was watching an episode of the beginning of her Solos. Her tenet helped her to level up her stats. After that H went to kayak driving Civic Honda.`
+
+  ```
+
+```js
 const users = [
 {
     _id: 'ab12ex',
@@ -151,5 +154,5 @@ const products = [
     b. Create a function called ***signIn*** which allows user to sign in to the application
 9. The products array has  three elements and each of them has six properties. 
     a. Create a function called rateProduct which rates the product
-    b. Create a functon which can calculate avarage ratings of a product
-10. Create a function called likeProduct. This functon will helps to like to the product if it is not liked and remove like if it was liked.
+    b. Create a function which can calculate average ratings of a product
+10. Create a function called likeProduct. This function will helps to like to the product if it is not liked and remove like if it was liked.
