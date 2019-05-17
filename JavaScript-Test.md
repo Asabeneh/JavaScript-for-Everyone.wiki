@@ -75,6 +75,7 @@ Don't use the built in reverse method.
 
 ```
 
+Questions:8, 9 and 10 are based on the following two arrays:users and products
 ```js
     const users = [
     {
@@ -153,7 +154,7 @@ Don't use the built in reverse method.
     b. Create a function called ***signIn*** which allows user to sign in to the application
 9. The products array has  three elements and each of them has six properties. 
 
-    a. Create a function called rateProduct which rates the product
+    a. Create a function called ***rateProduct*** which rates the product
 
-    b. Create a function which can calculate average ratings of a product
-10. Create a function called likeProduct. This function will helps to like to the product if it is not liked and remove like if it was liked.
+    b. Create a function called ***averageRating*** which calculate the average rating of a product
+10. Create a function called ***likeProduct***. This function will helps to like to the product if it is not liked and remove like if it was liked.
