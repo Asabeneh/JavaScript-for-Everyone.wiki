@@ -39,13 +39,13 @@
     isEmpty({}) //true
     isEmpty({name:'Asabeneh', age:200}) // false
 ```
-5. a. Create a function called ***reverse*** which take a parameter and it returns the reverse of the parameter:
+5.  a. Create a function called ***reverse*** which take a parameter and it returns the reverse of the parameter:
 ```js
    reverse('cat'); // tac
    reverse('123'); // 321
 
 ``` 
-   b. Create a function called ***isPalindrome*** which check if a parameter is a palindrome or not.
+    b. Create a function called ***isPalindrome*** which check if a parameter is a palindrome or not.
 Don't use the built in reverse method.
 ```js
       console.log(isPalindrome('Anna'));//true
