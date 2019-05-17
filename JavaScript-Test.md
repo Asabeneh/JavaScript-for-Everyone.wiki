@@ -48,7 +48,7 @@
 
 ``` 
  b. Create a function called ***isPalindrome*** which check if a parameter is a palindrome or not.
-
+Use the function from a to reverse words.
 ```js
       console.log(isPalindrome('Anna'));//true
       console.log(isPalindrome(121));//true
