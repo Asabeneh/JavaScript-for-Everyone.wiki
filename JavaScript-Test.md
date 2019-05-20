@@ -33,7 +33,7 @@
 4. Create a function called ***isEmpty*** which check if the parameter is empty. If the parameter is empty, it returns true else it returns false.
 ```js
     isEmpty('') // true
-    isEmpty(' ') // true
+    isEmpty(' ') // false
     isEmpty('Asabeneh') // false
     isEmpty([]) // true
     isEmpty(['HTML', 'CSS', 'JS']) // false;
