@@ -60,7 +60,7 @@ Use the function from a to reverse words.
 
 6. Create a function called ***countPalindrowWords*** which counts the number of palindrome words in the palindoromeWords array or in any array.
 ```js
-      const palindromeWords = [
+      const words = [
         'Anna',
         'Asa',
         'Civic',
