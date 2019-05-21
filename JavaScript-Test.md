@@ -130,31 +130,34 @@ Questions:8, 9 and 10 are based on the following two arrays:users and products
     ];
 
     const products = [
-        {
-            _id: 'eedfcf',
-            name: 'mobile phone',
-            description: 'Huawei Honor',
-            price:200,
-            Rating: [{ userId: 'fg12cy', rating: 5 }, { userId: 'zwf8md', rating: 4.5 }],
-            likes: []
-        },
-        {
-            _id: 'aegfal',
-            name: 'Laptop',
-            description: 'MacPro: System Darwin',
-            price:2500,
-            Rating: [],
-            likes: ['fg12cy']
-        },
-        {
-            _id: 'hedfcg',
-            name: 'TV',
-            description: 'Smart TV:Procaster',
-            price:400,
-            Rating: [{userId: 'fg12cy', rating:5}],
-            likes: ['fg12cy']
-        }
-    ]
+  {
+    _id: 'eedfcf',
+    name: 'mobile phone',
+    description: 'Huawei Honor',
+    price: 200,
+    ratings: [
+      { userId: 'fg12cy', rate: 5 },
+      { userId: 'zwf8md', rate: 4.5 }
+    ],
+    likes: []
+  },
+  {
+    _id: 'aegfal',
+    name: 'Laptop',
+    description: 'MacPro: System Darwin',
+    price: 2500,
+    ratings: [],
+    likes: ['fg12cy']
+  },
+  {
+    _id: 'hedfcg',
+    name: 'TV',
+    description: 'Smart TV:Procaster',
+    price: 400,
+    ratings: [{ userId: 'fg12cy', rate: 5 }],
+    likes: ['fg12cy']
+  }
+];
  ```
 8. Imagine you are getting the above users collection from a MongoDB database. 
 
