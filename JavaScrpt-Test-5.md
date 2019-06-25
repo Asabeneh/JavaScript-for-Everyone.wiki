@@ -51,7 +51,7 @@ console.log(countWords(sentence));
  const supportWords = ['I', 'me', 'mine', 'myself', 'you', 'yours', 'yourself', 'he', 'him', 'his', 'himself', 'she', 'her', 'hers', 'herself', 'it', 'its', 'itself', 'we', 'us', 'our', 'ours', 'ouselves','they', 'them', 'themselves', 'be', 'been', 'being', 'am','is', 'was','are', 'were', 'do','does', 'did', 'done', 'has', 'have', 'had', 'will', 'would', 'can', 'could', 'may', 'might', 'shall', 'should', 'and', 'but', 'than', 'the', 'an','as', 'a', 'any', 'to', 'if', 'in', 'into','there', 'this', 'that', 'those', 'more', 'most', 'many', 'much', 'less', 'for', 'by', 'of', 'at', 'on','or','not','how','who', 'what', 'which', 'whose','when','why', 'where', 'so', 'also'];
 console.log(countOnlyMainWords(sentence))
 {
-words: const words = [
+words:[
   "teacher",
  "love",
  "teaching",
@@ -106,6 +106,7 @@ a. arrayOfHexaColors:
 ["#54775c", "#d796db", "#83ae76"]
  console.log(arrayOfHexaColors(5))
 ["#a9db90", "#c97dd1", "#af276c", "#d72dcd", "#615313"]
-```js
-9. Write a function called ***arrayOfHexaOrRGB*** which generate array or hexa or rgb colors
+```
+9. Write a function called ***arrayOfHexaOrRgb*** which generate an array of hexa or rgb colors:
+
 10. Check the similarity between the following texts.
