@@ -1,0 +1,44 @@
+1. a) A weight of an object is different on differents planet and it is calculated as ***w = mg***. Write a function which calculate the weight of an object. It takes mass and gravity as a parametr. If the gravity is not given assume it is earth and the the approximate gravity of the earth is ***10 m/s2***. A wieght of a 100 kg object on different planets is as follows:
+```js
+  console.log(weight(100)) // 1000 N Earth
+  console.log(weight(100, 25)) //2500 N // Jupiter
+  console.log(weight(100, 0.58)) //58 N // Pluto
+  console.log(weight(100, 1.62)) //162 N // Moon
+```
+  b) Write a function which takes mass of an object and name of a planet and it returns the weight of the object in the planet.
+  Different gravities in m/s2:
+  - sun: 274
+  - Jupiter:25
+  - Earth: 9.79
+  - Venus: 8.87
+  - Mars:3.71
+  - Moon: 1.62
+```js 
+  console.log(weightOfObject(100, 'earth'))
+  console.log(weightOfObject(100, 'Earth'))
+  console.log(weightOfObject(100, 'Venus'))
+  console.log(weightOfObject(100, 'MOON'))
+```
+2. Write a function called ***cleanText***. The function takes raw text as a parameter and returns the clean text.
+```js
+   const sentence = `%I $am@% a %tea@cher%, &and& I lo%#ve %tea@ching%;. There $is nothing; &as& mo@re rewarding as educa@ting &and& @emp%o@wering peo@ple. ;I found tea@ching m%o@re interesting tha@n any other %jo@bs. %Do@es thi%s mo@tivate yo@u to be a tea@cher!?`;
+console.log(cleanText(sentence));
+  `I am a teacher and I love teaching. There is nothing as more rewarding as educating and empowering people. I found teaching more interesting than any other jobs. Does this motivate you to be a teacher?`
+  ```
+  3. After cleaning the text in the sentence from question number 2 give the following text.count the number of words in this text Don't include words with only one letter.
+```js
+ const paragraph=  `I am a teacher and I love teaching. There is nothing as more rewarding as educating and empowering people. I found teaching more interesting than any other jobs. Does this motivate you to be a teacher?`
+ 
+console.log(countWords(paragraph));
+31
+```
+4. How many words were used to construct this sentence.
+```js
+ console.log(varietyOfWords(sentence))
+```
+5. Create a function called ***countOnlyMainWords*** which count verbs which has content.
+6. Write a function called headAndTail which find the head or tail of the array.Head is the first five elements in the array and similarily tail is the last five elements in the array.  First, check if the parameter passed is an array if not return an appropriate feedback.
+7. Write a function called ***stat**, it takes only an array as a parameter and calculates mean, median, mode and range from an array.
+8. Write two functions which are called ***arrayOfRGBColors*** and ***arrayOfHexaColors*** which take positive integer as parameter
+9. Write a function called ***arrayOfHexaOrRGB*** which generate array or hexa or rgb colors
+10. Check the similarity between the following texts.
