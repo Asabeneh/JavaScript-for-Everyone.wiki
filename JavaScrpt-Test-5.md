@@ -80,7 +80,7 @@ console.log(headAndTail(numbers).tail)
 [11, 4, 5, 10, 9]
 ```
 
-7. Write a function called ***stat**, it takes only an array as a parameter and calculates mean, median, mode and range from students JavaScript test array.
+7. Write a function called ***stat***, it takes only an array as a parameter and calculates mean, median, mode and range from students JavaScript test array.
 ```js
 const scores = [37, 34, 49, 57, 70.5, 61, 67.5, 90, 66.5, 70, 35.5, 44, 43, 29, 12.5, 95, 57, 36.5, 88, 33, 77.5, 82.5];
 console.log(stat(scores).mean);
@@ -90,6 +90,7 @@ console.log(stat(scores).mode)
 ```
 8. Write two functions which are called ***arrayOfRgbColors*** and ***arrayOfHexaColors*** which take positive integer as parameter.
 a. arrayOfRgbColors:
+```js
   console.log(arrayOfRgbColors())
 ["rgb(128, 124, 101)"]
   console.log(arrayOfRgbColors(3))
