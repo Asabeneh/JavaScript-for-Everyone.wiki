@@ -88,6 +88,24 @@ console.log(stat(scores).median);
 console.log(stat(scores).range);
 console.log(stat(scores).mode)
 ```
-8. Write two functions which are called ***arrayOfRGBColors*** and ***arrayOfHexaColors*** which take positive integer as parameter
+8. Write two functions which are called ***arrayOfRgbColors*** and ***arrayOfHexaColors*** which take positive integer as parameter.
+a. arrayOfRgbColors:
+  console.log(arrayOfRgbColors())
+["rgb(128, 124, 101)"]
+  console.log(arrayOfRgbColors(3))
+["rgb(128, 124, 101)", "rgb(128, 124, 101)", "rgb(128, 124, 101)"]
+  console.log(arrayOfRgbColors(5))
+["rgb(115, 120, 242)", "rgb(115, 120, 242)", "rgb(115, 120, 242)", "rgb(115, 120, 242)", "rgb(115, 120, 242)"]
+```js
+```
+a. arrayOfHexaColors:
+ console.log(arrayOfHexaColors())
+["#402796"]
+ console.log(arrayOfHexaColors(3))
+["#54775c", "#d796db", "#83ae76"]
+ console.log(arrayOfHexaColors(5))
+["#a9db90", "#c97dd1", "#af276c", "#d72dcd", "#615313"]
+```js
+```
 9. Write a function called ***arrayOfHexaOrRGB*** which generate array or hexa or rgb colors
 10. Check the similarity between the following texts.
