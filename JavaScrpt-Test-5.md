@@ -46,7 +46,31 @@ console.log(countWords(paragraph));
  console.log(varietyOfWords(sentence))
 28
 ```
-5. Create a function called ***countOnlyMainWords*** which count verbs which has content.
+5. Create a function called ***countOnlyMainWords*** which count verbs which main importance in the sentence. The function return an object with keys words which is going to be array of main words and count, the number of main words.
+```js
+ const supportWords = ['I', 'me', 'mine', 'myself', 'you', 'yours', 'yourself', 'he', 'him', 'his', 'himself', 'she', 'her', 'hers', 'herself', 'it', 'its', 'itself', 'we', 'us', 'our', 'ours', 'ouselves','they', 'them', 'themselves', 'be', 'been', 'being', 'am','is', 'was','are', 'were', 'do','does', 'did', 'done', 'has', 'have', 'had', 'will', 'would', 'can', 'could', 'may', 'might', 'shall', 'should', 'and', 'but', 'than', 'the', 'an','as', 'a', 'any', 'to', 'if', 'in', 'into','there', 'this', 'that', 'those', 'more', 'most', 'many', 'much', 'less', 'for', 'by', 'of', 'at', 'on','or','not','how','who', 'what', 'which', 'whose','when','why', 'where', 'so', 'also'];
+console.log(countOnlyMainWords(sentence))
+{
+words: const words = [
+  "teacher",
+ "love",
+ "teaching",
+ "nothing",
+ "rewarding",
+ "educating",
+ "empowering",
+ "people",
+ "found",
+ "teaching",
+"interesting",
+"other",
+"jobs",
+"motivate",
+"teacher"
+],
+count:15
+} 
+```
 6. Write a function called headAndTail which find the head or tail of the array.Head is the first five elements in the array and similarily tail is the last five elements in the array.  First, check if the parameter passed is an array if not return an appropriate feedback.
 7. Write a function called ***stat**, it takes only an array as a parameter and calculates mean, median, mode and range from an array.
 8. Write two functions which are called ***arrayOfRGBColors*** and ***arrayOfHexaColors*** which take positive integer as parameter
