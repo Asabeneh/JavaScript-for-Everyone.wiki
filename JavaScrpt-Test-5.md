@@ -96,9 +96,9 @@ a. arrayOfRgbColors:
 ["rgb(128, 124, 101)", "rgb(128, 124, 101)", "rgb(128, 124, 101)"]
   console.log(arrayOfRgbColors(5))
 ["rgb(115, 120, 242)", "rgb(115, 120, 242)", "rgb(115, 120, 242)", "rgb(115, 120, 242)", "rgb(115, 120, 242)"]
-```js
 ```
 a. arrayOfHexaColors:
+```js
  console.log(arrayOfHexaColors())
 ["#402796"]
  console.log(arrayOfHexaColors(3))
@@ -106,6 +106,5 @@ a. arrayOfHexaColors:
  console.log(arrayOfHexaColors(5))
 ["#a9db90", "#c97dd1", "#af276c", "#d72dcd", "#615313"]
 ```js
-```
 9. Write a function called ***arrayOfHexaOrRGB*** which generate array or hexa or rgb colors
 10. Check the similarity between the following texts.
