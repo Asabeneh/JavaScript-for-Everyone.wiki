@@ -1,9 +1,13 @@
 1. a) A weight of an object is different on differents planet and it is calculated as ***w = mg***. Write a function which calculate the weight of an object. It takes mass and gravity as a parametr. If the gravity is not given assume it is earth and the the approximate gravity of the earth is ***10 m/s2***. A wieght of a 100 kg object on different planets is as follows:
 ```js
-  console.log(weight(100)) // 1000 N Earth
-  console.log(weight(100, 25)) //2500 N // Jupiter
-  console.log(weight(100, 0.58)) //58 N // Pluto
-  console.log(weight(100, 1.62)) //162 N // Moon
+  console.log(weight(100)) //Earth
+1000 N 
+  console.log(weight(100, 25)) //Jupiter
+2500 N 
+  console.log(weight(100, 0.58)) //Pluto
+58 N
+  console.log(weight(100, 1.62)) / Moon
+162 N
 ```
   b) Write a function which takes mass of an object and name of a planet and it returns the weight of the object in the planet.
   Different gravities in m/s2:
@@ -15,9 +19,15 @@
   - Moon: 1.62
 ```js 
   console.log(weightOfObject(100, 'earth'))
+979.00 N
   console.log(weightOfObject(100, 'Earth'))
+979.00 N
   console.log(weightOfObject(100, 'Venus'))
+887.00 N
   console.log(weightOfObject(100, 'MOON'))
+162 N
+console.log(weightOfObject(100, 'moon'))
+162 N
 ```
 2. Write a function called ***cleanText***. The function takes raw text as a parameter and returns the clean text.
 ```js
