@@ -94,9 +94,9 @@ a. arrayOfRgbColors:
   console.log(arrayOfRgbColors())
 ["rgb(128, 124, 101)"]
   console.log(arrayOfRgbColors(3))
-["rgb(128, 124, 101)", "rgb(128, 124, 101)", "rgb(128, 124, 101)"]
+["rgb(201, 137, 95)", "rgb(35, 67, 50)", "rgb(21, 217, 92)"]
   console.log(arrayOfRgbColors(5))
-["rgb(115, 120, 242)", "rgb(115, 120, 242)", "rgb(115, 120, 242)", "rgb(115, 120, 242)", "rgb(115, 120, 242)"]
+["rgb(201, 137, 95)", "rgb(35, 67, 50)", "rgb(21, 217, 92)", "rgb(176, 113, 68)", "rgb(245, 70, 80)"]
 ```
 a. arrayOfHexaColors:
 ```js
