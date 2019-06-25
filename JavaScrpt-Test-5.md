@@ -71,7 +71,16 @@ words: const words = [
 count:15
 } 
 ```
-6. Write a function called headAndTail which find the head or tail of the array.Head is the first five elements in the array and similarily tail is the last five elements in the array.  First, check if the parameter passed is an array if not return an appropriate feedback.
+6. Write a function called headAndTail which find the head or tail of the array. Head is the first five elements in the array and similarly tail is the last five elements in the array.  First, check the array has more than five elements if not return the array itself. And, also check if the parameter passed is an array if not return an appropriate feedback.
+```js
+  const numbers = [1, 3, 6, 8, 11, 4, 5, 10, 9];
+console.log(headAndTail(numbers).head)
+[1, 3, 6, 8, 11]
+console.log(headAndTail(numbers).tail)
+[11, 4, 5, 10, 9]
+
+```
+
 7. Write a function called ***stat**, it takes only an array as a parameter and calculates mean, median, mode and range from an array.
 8. Write two functions which are called ***arrayOfRGBColors*** and ***arrayOfHexaColors*** which take positive integer as parameter
 9. Write a function called ***arrayOfHexaOrRGB*** which generate array or hexa or rgb colors
