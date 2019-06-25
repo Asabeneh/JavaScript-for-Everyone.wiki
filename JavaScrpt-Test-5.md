@@ -127,4 +127,7 @@ a. arrayOfHexaColors:
           //["rgb(214, 243, 237)", "rgb(214, 243, 237)", "rgb(214, 243, 237)"]
 ```
 
-10. Check the similarity between the following texts.
+10. On this [data](https://github.com/Asabeneh/JavaScript-for-Everyone/tree/master/data) folder there are two speech transcripts. 
+a. Write a function which find the 10 most used words in the speech.
+b. Find the Melina's and Michele's 10 most frequently used words in their speech
+c. Do you think there is similarity between the speeches ?
