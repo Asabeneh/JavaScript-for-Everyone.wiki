@@ -6,7 +6,7 @@
 2500 N 
   console.log(weight(100, 0.58)) //Pluto
 58 N
-  console.log(weight(100, 1.62)) / Moon
+  console.log(weight(100, 1.62)) //Moon
 162 N
 ```
   b) Write a function which takes mass of an object and name of a planet and it returns the weight of the object in the planet.
@@ -35,16 +35,16 @@ console.log(weightOfObject(100, 'moon'))
 console.log(cleanText(sentence));
   `I am a teacher and I love teaching. There is nothing as more rewarding as educating and empowering people. I found teaching more interesting than any other jobs. Does this motivate you to be a teacher?`
   ```
-  3. After cleaning the text in the sentence from question number 2 give the following text.count the number of words in this text Don't include words with only one letter.
+  3. After cleaning the text in the sentence from question number 2 you will get the following text. Count the number of words in this text. Don't include words with only one letter.
 ```js
  const paragraph=  `I am a teacher and I love teaching. There is nothing as more rewarding as educating and empowering people. I found teaching more interesting than any other jobs. Does this motivate you to be a teacher?`
- 
 console.log(countWords(paragraph));
 31
 ```
-4. How many words were used to construct this sentence.
+4. How many words were used to construct this sentence. Now, don't exclude one letter words.
 ```js
  console.log(varietyOfWords(sentence))
+28
 ```
 5. Create a function called ***countOnlyMainWords*** which count verbs which has content.
 6. Write a function called headAndTail which find the head or tail of the array.Head is the first five elements in the array and similarily tail is the last five elements in the array.  First, check if the parameter passed is an array if not return an appropriate feedback.
