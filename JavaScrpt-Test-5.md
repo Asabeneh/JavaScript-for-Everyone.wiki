@@ -1,4 +1,4 @@
-1. a) A weight of an object is different on differents planet and it is calculated as ***w = mg***. Write a function which calculate the weight of an object. It takes mass and gravity as a parametr. If the gravity is not given assume it is earth and the the approximate gravity of the earth is ***10 m/s2***. A wieght of a 100 kg object on different planets is as follows:
+1. a) A weight of an object is different on different planet and it is calculated as ***w = mg***. Write a function which calculate the weight of an object. It takes mass and gravity as a parameter. If the gravity is not given assume it is earth and the the approximate gravity of the earth is ***10 m/s2***. A weight of a 100 kg object on different planets is as follows:
 ```js
   console.log(weight(100)) //Earth
 1000 N 
@@ -127,7 +127,7 @@ a. arrayOfHexaColors:
           //["rgb(214, 243, 237)", "rgb(214, 243, 237)", "rgb(214, 243, 237)"]
 ```
 
-10. On this [data](https://github.com/Asabeneh/JavaScript-for-Everyone/tree/master/data) folder there are two speech transcripts. 
+10. On this [data](https://github.com/Asabeneh/JavaScript-for-Everyone/tree/master/data) folder there are two speech transcripts. Use the supportWords array to exclude which are not that much relevance for the message of the speech.
 - a. Write a function which find the 10 most used words in the speech.
 - b. Find the Melina's and Michele's 10 most frequently used words in their speech
 - c. Do you think there is similarity between the speeches ?
