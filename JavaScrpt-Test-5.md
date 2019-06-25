@@ -100,16 +100,16 @@ a. arrayOfRgbColors:
 ```
 a. arrayOfHexaColors:
 ```js
- console.log(arrayOfHexaColors())
-["#402796"]
- console.log(arrayOfHexaColors(3))
-["#54775c", "#d796db", "#83ae76"]
- console.log(arrayOfHexaColors(5))
-["#a9db90", "#c97dd1", "#af276c", "#d72dcd", "#615313"]
+      console.log(arrayOfHexaColors())
+        ["#402796"]
+      console.log(arrayOfHexaColors(3))
+        ["#54775c", "#d796db", "#83ae76"]
+      console.log(arrayOfHexaColors(5))
+        ["#a9db90", "#c97dd1", "#af276c", "#d72dcd", "#615313"]
 ```
 9. Write a function called ***arrayOfHexaOrRgb*** which generate an array of hexa or rgb colors:
 ```js
-console.log(arrayOfHexaOrRgb())
+          console.log(arrayOfHexaOrRgb())
           //["#53aa1a"]
           console.log(arrayOfHexaOrRgb('hexa'))
           //["#ebca77"]
