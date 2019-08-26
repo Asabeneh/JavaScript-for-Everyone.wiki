@@ -49,6 +49,7 @@
    4. Add SQL without level to the data science skill sets
 
   ```js
+
       const student = {
         name: 'David',
         age: 25,
@@ -69,6 +70,7 @@
           dataScience:['Python', 'R', 'D3.js']
         }
       }
+
     ```
    The copied object output should look like this:
   ```js
@@ -95,6 +97,7 @@
         dataScience: ['Python','R','D3.js','SQL']
       }
     }
+
   ```
 8. Use the student object to solve the following questions:
    1. Find the length of student object keys
@@ -113,13 +116,14 @@
     
 ```js
       const numbers = [1,3,4]
-      const names = ['Asab', 'Masood',250];
+      const names = ['Asab', 'Masood'];
       const bools = [true, false, true, true, false]
       const mixedData = ['Asab', 'JS', true, 2019, {name:'Asab', lang:'JS'}]
-      console.log(checkDataTypes(numbers, 'num')) // true
+      const object = [{name:'Asab', lang:'JS'}]
+      console.log(checkDataTypes(numbers, 'number')) // true
       console.log(checkDataTypes(numbers, 'string')) // false
-      console.log(checkDataTypes(names, 'string')) // false
-      console.log(checkDataTypes(bool, 'boolean')) // false
+      console.log(checkDataTypes(names, 'string')) // true
+      console.log(checkDataTypes(bool, 'boolean')) // true
       console.log(checkDataTypes(mixedData, 'boolean')) // false
-      console.log(checkDataTypes(mixedData, 'object')) // false
+      console.log(checkDataTypes(obj, 'object')) // true
 ```
