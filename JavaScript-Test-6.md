@@ -15,9 +15,9 @@
    2. Implement this function using arrow function
 
 4. Write a function which calculate mean, median and range of an array.
-5. A junior developer structure student name, skills and score in array of arrays which may not easy to read. Destruction the following array to to name, skills and scores variable.
+5. A junior developer structure student name, skills and score in array of arrays which may not easy to read. Destruction the following array name to name, skills array to skills, scores array to scores, JavaScript score to jsScore and React score to reactScore variable.
    ```js
-    const student = [['David', ['HTM', 'CSS', 'JS', 'React'], [98, 85, 90, 95]]
+     const student = ['David', ['HTM', 'CSS', 'JS', 'React'], [98, 85, 90, 95]]
    ```
 6. Write a function called convertArrayToObject which can convert the array to a structure object.
 
@@ -110,7 +110,8 @@
         console.log(add(2,3) === add(2)(3)) // true
     ```
 10.  Write a function called checkDataTypes it takes an array and a data type. It returns true if the array has the same data types.
-    ```js
+    
+```js
       const numbers = [1,3,4]
       const names = ['Asab', 'Masood',250];
       const bools = [true, false, true, true, false]
@@ -121,5 +122,4 @@
       console.log(checkDataTypes(bool, 'boolean')) // false
       console.log(checkDataTypes(mixedData, 'boolean')) // false
       console.log(checkDataTypes(mixedData, 'object')) // false
-
-    ```
+```
