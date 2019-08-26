@@ -15,14 +15,11 @@
    2. Implement this function using arrow function
 
 4. Write a function which calculate mean, median and range of an array.
-5. A junior developer structure students name, skills and score in array of arrays which may not easy to read. Destruction the following array to to name, skills and scores variable.
+5. A junior developer structure student name, skills and score in array of arrays which may not easy to read. Destruction the following array to to name, skills and scores variable.
    ```js
-    const students = [
-      ['David', ['HTM', 'CSS', 'JS', 'React'], [98, 85, 90, 95]],
-      ['John', ['HTM', 'CSS', 'JS', 'React'], [85, 80, 85, 80]]
-    ]
+    const student = [['David', ['HTM', 'CSS', 'JS', 'React'], [98, 85, 90, 95]]
    ```
-6. Write a function convertArrayToObject which can convert the array to a structure object.
+6. Write a function called convertArrayToObject which can convert the array to a structure object.
 
   ```js
       const students = [
@@ -43,7 +40,6 @@
           scores: [85, 80,85,80]
         }
       ]
-
   ```
 7. Copy the student object to newStudent without mutating the original object. In the new object add the following ?
 
@@ -73,7 +69,6 @@
           dataScience:['Python', 'R', 'D3.js']
         }
       }
-
     ```
    The copied object output should look like this:
   ```js
