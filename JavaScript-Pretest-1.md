@@ -16,7 +16,7 @@
     Hi Angelica, nice to meet you. I am Asabeneh. Welcome to Integrify.
     ...
 ```
-    2. Write a function called greet which take an array of names. Use your function to greet all the your classmates.
+      2. Write a function called greet which take an array of names. Use your function to greet all the your classmates.
 
 ```js
     Hi Angelica, nice to meet you. I am Asabeneh a teacher here at Integrify. Welcome to Integrify.
