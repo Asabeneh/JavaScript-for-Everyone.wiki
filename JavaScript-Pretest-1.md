@@ -3,7 +3,7 @@
    1. Write a function called greetStudents, which take an array of names. Use your function to greet all the your classmates.
 
 ```js
-[
+const names = [
 'Pradip',
 'Van',
 'Thanh',
@@ -13,7 +13,7 @@
 'Devendra',
 'Anzhelika'
 ]
-console.log(greet('Asabeneh', 'teacher'))
+console.log(greetStudents(mames))
     Hi Angelica, nice to meet you. I am Asabeneh. Welcome to Integrify.
     ...
 ```
