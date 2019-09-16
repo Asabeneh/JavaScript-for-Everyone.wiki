@@ -49,6 +49,7 @@ console.log(greet('Joshua'))
    ```js
      const student = ['David', ['HTM', 'CSS', 'JS', 'React'], [98, 85, 90, 95]]
      console.log(name, skills, scores, jsScore, reactScore)
+     console.log(jsScore, reactScore)
 
    ```
 7. Write a function called convertArrayToObject which can convert the array to a structured object.
