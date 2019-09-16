@@ -130,6 +130,8 @@ console.log(greet('Joshua'))
     1. 'Facebook, Google, Microsoft, Apple, IBM,Oracle, Amazon'. This string contains big IT companies. Write a function called companiesWithTwoOs check if the company has two os are return an array containing the companies.
 
     2. Find out which letter is used many times as initial for a country name from the [countries](https://github.com/Asabeneh/JavaScript-for-Everyone/blob/master/data/countries.js) array (eg. Finland, Fiji, France etc)
+    3. Write the function called tenMostSpokenLanaguages, it takes the [countries](https://github.com/Asabeneh/JavaScript-for-Everyone/blob/master/data/countries-obj.js)object and return the array of objects. The language is key and value is the number of places the language is spoken.
+
 
 9.  Make a function called add which give truthy value when add(a, b) === add(a)(b)
     ```js
