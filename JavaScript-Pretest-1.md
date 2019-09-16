@@ -13,7 +13,7 @@ const names = [
 'Devendra',
 'Anzhelika'
 ]
-console.log(greetStudents(mames))
+console.log(greetStudents(names))
     Hi Angelica, nice to meet you. I am Asabeneh. Welcome to Integrify.
     ...
 ```
@@ -22,7 +22,10 @@ console.log(greetStudents(mames))
 ```js
 console.log(greet('Asabeneh', 'teacher'))
     Hi Angelica, nice to meet you. I am Asabeneh and I am a teacher here at Integrify. Welcome to Integrify.
-    Hi Angelica, nice to meet you. I am Van a student and I am a student here at Integrify. Welcome to Integrify
+console.log(greet('Van'))
+    Hi Angelica, nice to meet you. I am Van and I am a student here at Integrify. Welcome to Integrify
+console.log(greet('Joshua'))
+    Hi Angelica, nice to meet you. I am Joshua  and I am a student here at Integrify. Welcome to Integrify
 ```
 
 2. Extract the numbers and calculate the total annual income of the person from the following text. ‘He earns 5000 euro from salary per month, 15000 euro annual bonus, 10000 euro online courses per month.’
@@ -123,8 +126,8 @@ console.log(greet('Asabeneh', 'teacher'))
 
   ```
 8. 
-   1.'Facebook, Google, Microsoft, Apple, IBM,Oracle, Amazon'. This string contains big IT companies. Write a function called companiesWithTwoOs check if the company has two os are return an array containing the companies.
-   1. Find out which letter is used many times as initial for a country name from the [countries](https://github.com/Asabeneh/JavaScript-for-Everyone/blob/master/data/countries.js) array (eg. Finland, Fiji, France etc)
+    1.'Facebook, Google, Microsoft, Apple, IBM,Oracle, Amazon'. This string contains big IT companies. Write a function called companiesWithTwoOs check if the company has two os are return an array containing the companies.
+    2. Find out which letter is used many times as initial for a country name from the [countries](https://github.com/Asabeneh/JavaScript-for-Everyone/blob/master/data/countries.js) array (eg. Finland, Fiji, France etc)
 
 9.  Make a function called add which give truthy value when add(a, b) === add(a)(b)
     ```js
