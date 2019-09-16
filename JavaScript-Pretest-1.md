@@ -125,7 +125,8 @@ console.log(greet('Joshua'))
     }
 
   ```
-8. 1.'Facebook, Google, Microsoft, Apple, IBM,Oracle, Amazon'. This string contains big IT companies. Write a function called companiesWithTwoOs check if the company has two os are return an array containing the companies.
+8.  The following are two different questions:
+    1.'Facebook, Google, Microsoft, Apple, IBM,Oracle, Amazon'. This string contains big IT companies. Write a function called companiesWithTwoOs check if the company has two os are return an array containing the companies.
 
     2. Find out which letter is used many times as initial for a country name from the [countries](https://github.com/Asabeneh/JavaScript-for-Everyone/blob/master/data/countries.js) array (eg. Finland, Fiji, France etc)
 
