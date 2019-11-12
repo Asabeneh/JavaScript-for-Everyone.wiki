@@ -34,7 +34,7 @@
 1. Declare a function called **randomNumbers** which can return an array of 7 numbers which range 1-20.
     ```js
     randomNumbers()
-    9
+    [9,4, 3, 5, 2, 8, 2]
     ```
 
 1. Declare a function called **sumOfEven**, it takes a positive integer as a parameter and it returns the sum of all numbers
