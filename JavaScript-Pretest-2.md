@@ -7,7 +7,7 @@
 
 1. Declare an array called **shoppingBasket** and put at  least 5 items you commonly put to your shopping basket.
 
-1.Declare a function called **sumOfAllNumbers**, it takes a positive integer as a parameter and it returns the sum of all the numbers 
+1. Declare a function called **sumOfAllNumbers**, it takes a positive integer as a parameter and it returns the sum of all the numbers 
 1. Declare a function called **listShoppingItems**, it takes your shopping basket array  you declared at question 4  as a parameter and it prints out the capitalized shopping items.
 ```js
 const list = [
