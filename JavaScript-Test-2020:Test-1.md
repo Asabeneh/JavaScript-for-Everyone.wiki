@@ -128,7 +128,6 @@ createArrayOfArrays(countries)
 
       Enter month: FEbruary
       February has 28 days.
-
     ```
 
 1. Write a function which generate random id or hexadecimal color or rgb color (5 pts)
@@ -138,6 +137,8 @@ createArrayOfArrays(countries)
     generate('hexa')  // '#ee33df'
     generate('rgb')   // rgb(240, 180, 80)
     ```
+
+
 
 ## Question 4
 
@@ -221,29 +222,26 @@ createArrayOfArrays(countries)
 
 ## Question 6
 
-1. Write a function called convertArrayToObject which can convert the array to a structured object. (5 pts)
+1. Write a function *sumOfAllNums* which takes unlimited number of arguments both in function declaration and arrow functions
 
     ```js
-    const students = [
-      ['David', ['HTM', 'CSS', 'JS', 'React'], [98, 85, 90, 95]],
-      ['John', ['HTM', 'CSS', 'JS', 'React'], [85, 80, 85, 80]]
-    ]
-
-    console.log(convertArrayToObject(students))
-    [
-      {
-        name: 'David',
-        skills: ['HTM', 'CSS', 'JS', 'React'],
-        scores: [98, 85, 90, 95]
-      },
-      {
-        name: 'John',
-        skills: ['HTM', 'CSS', 'JS', 'React'],
-        scores: [85, 80, 85, 80]
-      }
-    ]
+    sumOfAllNums(2, 3, 1)  // 6
+    sumOfAllNums(1, 2, 3, 4, 5) // 15
+    sumOfAllNums(1000, 900, 120) // 2020
     ```
 
+1. An array is written as follows
+
+    ```js
+    const [x, y] = [2, (a, b, c) => a ** 2 - 4 * a + 3 ]
+    ```
+
+    Find the following:
+
+    - Find x
+    - Find y
+    - Find y(x)
+  
 1. Copy the student object to newStudent without mutating the original object. In the new object add the following ? (5 pts)
 
 - Add *Bootstrap* with level 8 to the front end skill sets
@@ -323,6 +321,28 @@ console.log(showDateTime('MMMM DD, YYYY hh:mm')) // April 4, 2020 16:21
 console.log(showDateTime('MMM DD, YYYY hh:mm'))  // Apr 4, 2020 16:21
 ```
 
+1. The following todoList has three tasks. Create an addTask, removeTask, editTask, toggleTask, toggleAll, removeAll functions to modify the todoList. Use the showDateTime function from the above question. (pt 5)
+
+```js
+const todoList = [
+  {
+    task:'Prepare JS Test',
+    time:'5/4/2020 8:30',
+    completed:true
+  },
+  {
+    task:'Give JS Test',
+    time:'6/4/2020 10:00',
+    completed:false
+  },
+  {
+    task:'Assess Test Result',
+    time:'4/3/2019 1:00',
+    completed:false
+  }
+]
+``
+
 ## Question 8
 
 1. What is a higher oder function? (1 pt)
@@ -340,12 +360,15 @@ console.log(showDateTime('MMM DD, YYYY hh:mm'))  // Apr 4, 2020 16:21
 
 1. What is the difference between forEach, map, filter and reduce? (1 pt)
 1. What is the difference between find and filter? (1pt)
-1. Which of the following mutate array: map, filter, reduce, slice, splice, concat, sort, some? (1pt)
+1. Which of the following mutate array: map, filter, reduce, slice, splice, concat, sort, some? (2pt)
 1. Generate random hexadecimal and rgb colors (6 pts)
   
 ```js
+// the function should be valid for hexadecimal, hexaDecimal, HEXA, hexa, rgb or RGB
+
 console.log(generateColor())          // #d1b0f0
 console.log(generateColor('hexa'))    // #19da38
+
 console.log(generateColor('rgb'))     // rgb(39,160,96)
 console.log(generateColor('hexa', 3)) // [ '#ce5438', '#365696', '#20cd3e' ]
 console.log(generateColor('rgb', 3))  // [ 'rgb(221,5,22)', 'rgb(119,169,192)', 'rgb(228,193,219)' ]
