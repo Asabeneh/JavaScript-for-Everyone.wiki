@@ -366,7 +366,43 @@ The copied object output should look like this:
 
     - How many languages are there in the countries API
     - Find the 15 most spoken languages
+
+    ```sh
+    [
+    {lang: "English", count: 91}
+    {lang: "French", count: 45}
+    {lang: "Arabic", count: 25}
+    {lang: "Spanish", count: 24}
+    {lang: "Portuguese", count: 9}
+    {lang: "Russian", count: 9}
+    {lang: "Dutch", count: 8}
+    {lang: "German", count: 7}
+    {lang: "Chinese", count: 5}
+    {lang: "Serbian", count: 4}
+    {lang: "Swahili", count: 4}
+    {lang: "Italian", count: 4}
+    {lang: "Swedish", count: 3}
+    {lang: "Albanian", count: 3}
+    {lang: "Croatian", count: 3}
+    ]
+    ```
+
     - Find the 10 most largest countries
+
+    ```sh
+    [
+    {country: "Russian Federation", area: 17124442}
+    {country: "Antarctica", area: 14000000}
+    {country: "Canada", area: 9984670}
+    {country: "China", area: 9640011}
+    {country: "United States of America", area: 9629091}
+    {country: "Brazil", area: 8515767}
+    {country: "Australia", area: 7692024}
+    {country: "India", area: 3287590}
+    {country: "Argentina", area: 2780400}
+    {country: "Kazakhstan", area: 2724900}
+    ]
+    ```
 
 1. Make a function called add which give truthy value when add(a, b) === add(a)(b) (5 pt)
 
