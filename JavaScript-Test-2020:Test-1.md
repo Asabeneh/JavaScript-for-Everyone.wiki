@@ -138,43 +138,50 @@ createArrayOfArrays(countries)
     generate('rgb')   // rgb(240, 180, 80)
     ```
 
-
-
 ## Question 4
 
 1. In the countries array remove the middle three countries and replace it with ESTONIA, FRANCE and GHANA.
 
-  ```js
-  const countries = [
-    'ALBANIA',
-    'BOLIVIA',
-    'CANADA',
-    'DENMARK',
-    'ETHIOPIA',
-    'FINLAND',
-    'GERMANY',
-    'HUNGARY',
-    'IRELAND',
-    'JAPAN',
-    'KENYA'
-  ]
-  ```
+    ```js
+    const countries = [
+      'ALBANIA',
+      'BOLIVIA',
+      'CANADA',
+      'DENMARK',
+      'ETHIOPIA',
+      'FINLAND',
+      'GERMANY',
+      'HUNGARY',
+      'IRELAND',
+      'JAPAN',
+      'KENYA'
+    ]
+    ```
+
+1. Write a function which check if items of an array are unique?
+
+    ```js
+      const arrOne = [1, 4, 6, 2, 1];
+      console.log(checkUniqueness(arrOne)) // false
+      const arrTwo = [1, 4, 6, 2, 3]
+      console.log(checkUniqueness(arrTwo)) // true
+    ```
 
 1. Write a function called checkDataTypes it takes an array and a data type. It returns true if the array has the same data types.
 
-    ```js
-    const numbers = [1, 3, 4]
-    const names = ['Asab', '30DaysOfJavaScript']
-    const bools = [true, false, true, true, false]
-    const mixedData = ['Asab', 'JS', true, 2019, { name: 'Asab', lang: 'JS' }]
-    const object = [{ name: 'Asab', lang: 'JS' }]
-    console.log(checkDataTypes(numbers, 'number')) // true
-    console.log(checkDataTypes(numbers, 'string')) // false
-    console.log(checkDataTypes(names, 'string')) // true
-    console.log(checkDataTypes(bool, 'boolean')) // true
-    console.log(checkDataTypes(mixedData, 'boolean')) // false
-    console.log(checkDataTypes(obj, 'object')) // true
-    ```
+      ```js
+      const numbers = [1, 3, 4]
+      const names = ['Asab', '30DaysOfJavaScript']
+      const bools = [true, false, true, true, false]
+      const mixedData = ['Asab', 'JS', true, 2019, { name: 'Asab', lang: 'JS' }]
+      const object = [{ name: 'Asab', lang: 'JS' }]
+      console.log(checkDataTypes(numbers, 'number')) // true
+      console.log(checkDataTypes(numbers, 'string')) // false
+      console.log(checkDataTypes(names, 'string')) // true
+      console.log(checkDataTypes(bool, 'boolean')) // true
+      console.log(checkDataTypes(mixedData, 'boolean')) // false
+      console.log(checkDataTypes(obj, 'object')) // true
+      ```
 
 ## Question 5
 
@@ -222,7 +229,7 @@ createArrayOfArrays(countries)
 
 ## Question 6
 
-1. Write a function *sumOfAllNums* which takes unlimited number of arguments both in function declaration and arrow functions
+1. Write a function *sumOfAllNums* which takes unlimited number of arguments both in function declaration and arrow functions (2.5 pts)
 
     ```js
     sumOfAllNums(2, 3, 1)  // 6
@@ -230,7 +237,7 @@ createArrayOfArrays(countries)
     sumOfAllNums(1000, 900, 120) // 2020
     ```
 
-1. An array is written as follows
+1. An array is written as follows (2.5 pts)
 
     ```js
     const [x, y] = [2, (a, b, c) => a ** 2 - 4 * a + 3 ]
@@ -308,40 +315,40 @@ The copied object output should look like this:
 
 ## Question 7
 
-1. Time is a very important physical quantity for web development. Develop a small program which print different time formats. Do not use any library, but you can use the Date constructor. (10 pts)
+1. Time is a very important physical quantity for web development. Develop a small program which print different time formats. Do not use any library, but you can use the Date constructor. (5 pts)
 
-```js
-console.log(showDateTime())                      // 4/4/2020
-console.log(showDateTime('dd/mm/yyyy'))          // 4/4/2020
-console.log(showDateTime('dd-mm-yyyy'))          // 4-4-2020
-console.log(showDateTime('dd-mm-yyyy hh:mm'))    // 4-4-2020 16:21
-console.log(showDateTime('dd/mm/yyyy hh:mm'))    // 4/4/2020 16:21
-console.log(showDateTime('MMMM DD, YYYY'))       // April 4, 2020
-console.log(showDateTime('MMMM DD, YYYY hh:mm')) // April 4, 2020 16:21
-console.log(showDateTime('MMM DD, YYYY hh:mm'))  // Apr 4, 2020 16:21
-```
+    ```js
+    console.log(showDateTime())                      // 4/4/2020
+    console.log(showDateTime('dd/mm/yyyy'))          // 4/4/2020
+    console.log(showDateTime('dd-mm-yyyy'))          // 4-4-2020
+    console.log(showDateTime('dd-mm-yyyy hh:mm'))    // 4-4-2020 16:21
+    console.log(showDateTime('dd/mm/yyyy hh:mm'))    // 4/4/2020 16:21
+    console.log(showDateTime('MMMM DD, YYYY'))       // April 4, 2020
+    console.log(showDateTime('MMMM DD, YYYY hh:mm')) // April 4, 2020 16:21
+    console.log(showDateTime('MMM DD, YYYY hh:mm'))  // Apr 4, 2020 16:21
+    ```
 
 1. The following todoList has three tasks. Create an addTask, removeTask, editTask, toggleTask, toggleAll, removeAll functions to modify the todoList. Use the showDateTime function from the above question. (pt 5)
 
-```js
-const todoList = [
-  {
-    task:'Prepare JS Test',
-    time:'5/4/2020 8:30',
-    completed:true
-  },
-  {
-    task:'Give JS Test',
-    time:'6/4/2020 10:00',
-    completed:false
-  },
-  {
-    task:'Assess Test Result',
-    time:'4/3/2019 1:00',
-    completed:false
-  }
-]
-``
+    ```js
+    const todoList = [
+      {
+        task:'Prepare JS Test',
+        time:'5/4/2020 8:30',
+        completed:true
+      },
+      {
+        task:'Give JS Test',
+        time:'6/4/2020 10:00',
+        completed:false
+      },
+      {
+        task:'Assess Test Result',
+        time:'4/3/2019 1:00',
+        completed:false
+      }
+    ]
+    ```
 
 ## Question 8
 
