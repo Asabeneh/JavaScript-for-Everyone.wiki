@@ -355,23 +355,23 @@ The copied object output should look like this:
 
 1. Use the countries API to fetch data about countries. (5 pt)
 
-  ```js
-  const API_URL = 'https://restcountries.eu/rest/v2/all'
-  ```
+      ```js
+      const API_URL = 'https://restcountries.eu/rest/v2/all'
+      ```
 
-Use the countries API to fetch data about countries.
-  
-- How many languages are there in the countries API
-- Find the 15 most spoken languages
-- Find the 10 most largest countries
+    Use the countries API to fetch data about countries.
+      
+    - How many languages are there in the countries API
+    - Find the 15 most spoken languages
+    - Find the 10 most largest countries
 
 1. Make a function called add which give truthy value when add(a, b) === add(a)(b) (5 pt)
 
-```js
-    console.log(add(2,3))                //5
-    console.log(add(2)(3))               //5
-    console.log(add(2,3) === add(2)(3))  // true
-```
+  ```js
+      console.log(add(2,3))                //5
+      console.log(add(2)(3))               //5
+      console.log(add(2,3) === add(2)(3))  // true
+  ```
 
 ## Question 9
 
