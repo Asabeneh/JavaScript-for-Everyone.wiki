@@ -138,6 +138,7 @@ createArrayOfArrays(countries)
     generate('rgb')   // rgb(240, 180, 80)
     ```
 
+
 ## Question 4
 
 1. In the countries array remove the middle three countries and replace it with ESTONIA, FRANCE and GHANA.
@@ -352,10 +353,19 @@ The copied object output should look like this:
 
 ## Question 8
 
-1. What is a higher oder function? (1 pt)
-1. What is call back ? (1 pt)
-1. What is pure function  and write one pure function? (2 pt)
-1. Make a function called add which give truthy value when add(a, b) === add(a)(b) (6 pt)
+1. Use the countries API to fetch data about countries. (5 pt)
+
+  ```js
+  const API_URL = 'https://restcountries.eu/rest/v2/all'
+  ```
+
+Use the countries API to fetch data about countries.
+  
+- How many languages are there in the countries API
+- Find the 15 most spoken languages
+- Find the 10 most largest countries
+
+1. Make a function called add which give truthy value when add(a, b) === add(a)(b) (5 pt)
 
 ```js
     console.log(add(2,3))                //5
@@ -392,3 +402,4 @@ console.log(generateColor('rgb', 3))  // [ 'rgb(221,5,22)', 'rgb(119,169,192)', 
 
 1. Write a function which check palindrome words (2.5 pts)
 1. Count the number of palindrome words in the string sentence after cleaning.(2.5 pts)
+
