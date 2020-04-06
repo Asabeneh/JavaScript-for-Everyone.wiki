@@ -240,7 +240,7 @@ createArrayOfArrays(countries)
 1. An array is written as follows (2.5 pts)
 
     ```js
-    const [x, y] = [2, (a, b, c) => a ** 2 - 4 * a + 3 ]
+    const [x, y] = [2, (a) => a ** 2 - 4 * a + 3 ]
     ```
 
     Find the following:
