@@ -369,21 +369,21 @@ The copied object output should look like this:
 
     ```sh
     [
-    {lang: "English", count: 91}
-    {lang: "French", count: 45}
-    {lang: "Arabic", count: 25}
-    {lang: "Spanish", count: 24}
-    {lang: "Portuguese", count: 9}
-    {lang: "Russian", count: 9}
-    {lang: "Dutch", count: 8}
-    {lang: "German", count: 7}
-    {lang: "Chinese", count: 5}
-    {lang: "Serbian", count: 4}
-    {lang: "Swahili", count: 4}
-    {lang: "Italian", count: 4}
-    {lang: "Swedish", count: 3}
-    {lang: "Albanian", count: 3}
-    {lang: "Croatian", count: 3}
+    {language: "English", countries: 91}
+    {language: "French", countries: 45}
+    {language: "Arabic", countries: 25}
+    {language: "Spanish", countries: 24}
+    {language: "Portuguese", countries: 9}
+    {language: "Russian", countries: 9}
+    {language: "Dutch", countries: 8}
+    {language: "German", countries: 7}
+    {language: "Chinese", countries: 5}
+    {language: "Serbian", countries: 4}
+    {language: "Swahili", countries: 4}
+    {language: "Italian", countries: 4}
+    {language: "Swedish", countries: 3}
+    {language: "Albanian", countries: 3}
+    {language: "Croatian", countries: 3}
     ]
     ```
 
