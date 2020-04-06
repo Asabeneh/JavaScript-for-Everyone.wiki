@@ -138,10 +138,9 @@ createArrayOfArrays(countries)
     generate('rgb')   // rgb(240, 180, 80)
     ```
 
-
 ## Question 4
 
-1. In the countries array remove the middle three countries and replace it with ESTONIA, FRANCE and GHANA.
+1. In the countries array remove the middle three countries and replace it with ESTONIA, FRANCE and GHANA.(2 pts)
 
     ```js
     const countries = [
@@ -159,7 +158,7 @@ createArrayOfArrays(countries)
     ]
     ```
 
-1. Write a function which check if items of an array are unique?
+1. Write a function which check if items of an array are unique? (4 pts)
 
     ```js
       const arrOne = [1, 4, 6, 2, 1];
@@ -168,7 +167,7 @@ createArrayOfArrays(countries)
       console.log(checkUniqueness(arrTwo)) // true
     ```
 
-1. Write a function called checkDataTypes it takes an array and a data type. It returns true if the array has the same data types.
+1. Write a function called checkDataTypes it takes an array and a data type. It returns true if the array has the same data types. (4 pts)
 
       ```js
       const numbers = [1, 3, 4]
@@ -186,7 +185,7 @@ createArrayOfArrays(countries)
 
 ## Question 5
 
-1. Destructure the following array into frontEnd and backEnd:(1 pts)
+1. Destructure the following array into frontEnd and backEnd:(1 pt)
 
     ```js
 
@@ -198,7 +197,7 @@ createArrayOfArrays(countries)
     console.log(backEnd)   // ['Node', 'Express', 'MongoDB']
     ```
 
-1. A junior developer structure student name, skills and score in array of arrays which may not easy to read and to work with. Destruction the following array name to name, skills array to each skills, scores array to each scores in one line.(3 pts)
+1. A junior developer structure student name, skills and score in array of arrays which may not easy to read and to work with. Destructure the following array name to name, skills array to each skills, scores array to each scores in one line.(3 pts)
 
     ```js
     const student = ['David', ['HTM', 'CSS', 'JS', 'React'], [98, 85, 90, 95]]
@@ -360,7 +359,7 @@ The copied object output should look like this:
       ```
 
     Use the countries API to fetch data about countries.
-      
+
     - How many languages are there in the countries API
     - Find the 15 most spoken languages
     - Find the 10 most largest countries
