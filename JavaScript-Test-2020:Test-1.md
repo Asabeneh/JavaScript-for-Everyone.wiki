@@ -136,7 +136,7 @@ createArrayOfArrays(countries)
     console.log(generate())              //  vaH10t
     console.log(generate('id'))          // X3ZBWP
     console.log(generate('hexa'))        // '#ee33df'
-    console.log(generate('hexadecimal')) // #5ccdfa
+    console.log(generate('hexadecimal')) // '#5ccdfa'
     console.log(generate('rgb'))         //  rgb(240, 180, 80)
     console.log(generate('RGB'))         // /rgb(240, 50, 80)
 
