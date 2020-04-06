@@ -127,6 +127,8 @@ createArrayOfArrays(countries)
       February has 28 days.
 
       Enter month: FEbruary
+      February has 28 days.
+
     ```
 
 1. Write a function which generate random id or hexadecimal color or rgb color (5 pts)
