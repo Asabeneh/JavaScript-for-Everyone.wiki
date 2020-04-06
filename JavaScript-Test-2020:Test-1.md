@@ -133,9 +133,13 @@ createArrayOfArrays(countries)
 1. Write a function which generate random id or hexadecimal color or rgb color (5 pts)
 
     ```sh
-    generate()        // UTyDrp
-    generate('hexa')  // '#ee33df'
-    generate('rgb')   // rgb(240, 180, 80)
+    console.log(generate())              //  vaH10t
+    console.log(generate('id'))          // X3ZBWP
+    console.log(generate('hexa'))        // '#ee33df'
+    console.log(generate('hexadecimal')) // #5ccdfa
+    console.log(generate('rgb'))         //  rgb(240, 180, 80)
+    console.log(generate('RGB'))         // /rgb(240, 50, 80)
+
     ```
 
 ## Question 4
